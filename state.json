@@ -13,7 +13,7 @@
    "size": 111.09570931954694,
    "atr": 1.5174731502526164,
    "best": 74.17,
-   "checked": 1796184000,
+   "checked": 1796187600,
    "opened": 1796097613.0459056,
    "balance_before": 1000.0,
    "risk0": 7.5,
@@ -58,7 +58,7 @@
   }
  },
  "cooldown": {},
- "last_daily": "2026-12-01",
+ "last_daily": "2026-12-02",
  "failed": [],
  "halted": false,
  "halt_until": 0,
