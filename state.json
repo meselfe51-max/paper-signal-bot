@@ -81,7 +81,7 @@
  "halt_until": 0,
  "reduced_until": 0,
  "outbox": [],
- "tg_offset": 372224487,
+ "tg_offset": 372224488,
  "peak_all": 1000.0,
  "btc_warn": false,
  "diagnostics": {
