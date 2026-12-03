@@ -13,7 +13,7 @@
    "size": 214.8577006846928,
    "atr": 35.70433156524446,
    "best": 3760.54,
-   "checked": 1796306400,
+   "checked": 1796310000,
    "opened": 1796299215.2488813,
    "balance_before": 992.9398370330781,
    "risk0": 7.447048777748085,
@@ -39,37 +39,37 @@
  ],
  "pairs": {
   "BTC/USD": {
-   "last_candle": 1796284800
+   "last_candle": 1796299200
   },
   "ETH/USD": {
-   "last_candle": 1796284800
+   "last_candle": 1796299200
   },
   "SOL/USD": {
-   "last_candle": 1796284800
+   "last_candle": 1796299200
   },
   "XRP/USD": {
-   "last_candle": 1796284800
+   "last_candle": 1796299200
   },
   "ADA/USD": {
-   "last_candle": 1796284800
+   "last_candle": 1796299200
   },
   "LINK/USD": {
-   "last_candle": 1796284800
+   "last_candle": 1796299200
   },
   "AVAX/USD": {
-   "last_candle": 1796284800
+   "last_candle": 1796299200
   },
   "LTC/USD": {
-   "last_candle": 1796284800
+   "last_candle": 1796299200
   },
   "DOT/USD": {
-   "last_candle": 1796284800
+   "last_candle": 1796299200
   },
   "ATOM/USD": {
-   "last_candle": 1796284800
+   "last_candle": 1796299200
   },
   "PAXG/USD": {
-   "last_candle": 1796284800
+   "last_candle": 1796299200
   }
  },
  "cooldown": {
@@ -92,7 +92,7 @@
    "blocked": {},
    "errors": {},
    "last": {
-    "at": 1796299215,
+    "at": 1796313614,
     "candle": 0,
     "score": 1.75,
     "threshold": 6.0,
@@ -125,7 +125,7 @@
    "blocked": {},
    "errors": {},
    "last": {
-    "at": 1796299215,
+    "at": 1796313614,
     "candle": 0,
     "score": 1.75,
     "threshold": 6.0,
@@ -160,7 +160,7 @@
    "blocked": {},
    "errors": {},
    "last": {
-    "at": 1796299215,
+    "at": 1796313614,
     "candle": 0,
     "score": 1.75,
     "threshold": 6.0,
@@ -195,7 +195,7 @@
    "blocked": {},
    "errors": {},
    "last": {
-    "at": 1796299215,
+    "at": 1796313614,
     "candle": 0,
     "score": 1.75,
     "threshold": 6.0,
@@ -230,7 +230,7 @@
    "blocked": {},
    "errors": {},
    "last": {
-    "at": 1796299215,
+    "at": 1796313614,
     "candle": 0,
     "score": 1.75,
     "threshold": 6.0,
@@ -265,7 +265,7 @@
    "blocked": {},
    "errors": {},
    "last": {
-    "at": 1796299215,
+    "at": 1796313614,
     "candle": 0,
     "score": 1.75,
     "threshold": 6.0,
@@ -300,7 +300,7 @@
    "blocked": {},
    "errors": {},
    "last": {
-    "at": 1796299215,
+    "at": 1796313614,
     "candle": 0,
     "score": 1.75,
     "threshold": 6.0,
@@ -335,7 +335,7 @@
    "blocked": {},
    "errors": {},
    "last": {
-    "at": 1796299215,
+    "at": 1796313614,
     "candle": 0,
     "score": 1.75,
     "threshold": 6.0,
@@ -370,9 +370,9 @@
    "blocked": {},
    "errors": {},
    "last": {
-    "at": 1796299215,
+    "at": 1796313614,
     "candle": 0,
-    "score": 1.75,
+    "score": 2.5,
     "threshold": 6.0,
     "regime": "bearish",
     "setup": "",
@@ -384,8 +384,7 @@
      "EMA20 بالای EMA50",
      "شیب EMA50 مثبت",
      "قدرت حرکت مناسب",
-     "ساختار ورود",
-     "فاصله مناسب از EMA20"
+     "ساختار ورود"
     ],
     "strategy_reasons": [
      "روند روزانه نزولی است",
@@ -405,7 +404,7 @@
    "blocked": {},
    "errors": {},
    "last": {
-    "at": 1796299215,
+    "at": 1796313614,
     "candle": 0,
     "score": 1.75,
     "threshold": 6.0,
@@ -440,22 +439,23 @@
    "blocked": {},
    "errors": {},
    "last": {
-    "at": 1796299215,
+    "at": 1796313614,
     "candle": 0,
-    "score": 6.25,
+    "score": 5.25,
     "threshold": 6.0,
     "regime": "bearish",
-    "setup": "شکست سقف میان‌مدت",
-    "strategy_ok": true,
+    "setup": "آمادگی شکست",
+    "strategy_ok": false,
     "failed_filters": [
      "رژیم روزانه صعودی",
      "قیمت بالای EMA200 چهار‌ساعته",
      "فاصله مناسب از EMA20"
     ],
     "strategy_reasons": [
-     "روند روزانه نزولی است"
+     "روند روزانه نزولی است",
+     "امتیاز کیفیت کمتر از حد لازم"
     ],
-    "decision": "ورود مجازی باز شد"
+    "decision": "برای این ارز معامله‌ی مجازی باز وجود دارد"
    },
    "last_checked_candle": 0,
    "last_outcome_candle": 0
