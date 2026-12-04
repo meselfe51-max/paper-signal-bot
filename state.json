@@ -36,37 +36,37 @@
  ],
  "pairs": {
   "BTC/USD": {
-   "last_candle": 1796371200
+   "last_candle": 1796385600
   },
   "ETH/USD": {
-   "last_candle": 1796371200
+   "last_candle": 1796385600
   },
   "SOL/USD": {
-   "last_candle": 1796371200
+   "last_candle": 1796385600
   },
   "XRP/USD": {
-   "last_candle": 1796371200
+   "last_candle": 1796385600
   },
   "ADA/USD": {
-   "last_candle": 1796371200
+   "last_candle": 1796385600
   },
   "LINK/USD": {
-   "last_candle": 1796371200
+   "last_candle": 1796385600
   },
   "AVAX/USD": {
-   "last_candle": 1796371200
+   "last_candle": 1796385600
   },
   "LTC/USD": {
-   "last_candle": 1796371200
+   "last_candle": 1796385600
   },
   "DOT/USD": {
-   "last_candle": 1796371200
+   "last_candle": 1796385600
   },
   "ATOM/USD": {
-   "last_candle": 1796371200
+   "last_candle": 1796385600
   },
   "PAXG/USD": {
-   "last_candle": 1796371200
+   "last_candle": 1796385600
   }
  },
  "cooldown": {
@@ -90,9 +90,9 @@
    "blocked": {},
    "errors": {},
    "last": {
-    "at": 1796385614,
+    "at": 1796400015,
     "candle": 0,
-    "score": 1.0,
+    "score": 1.75,
     "threshold": 6.0,
     "regime": "bearish",
     "setup": "",
@@ -103,7 +103,6 @@
      "EMA20 بالای EMA50",
      "شیب EMA50 مثبت",
      "قدرت حرکت مناسب",
-     "حجم تأییدکننده",
      "ساختار ورود",
      "فاصله مناسب از EMA20"
     ],
@@ -124,7 +123,7 @@
    "blocked": {},
    "errors": {},
    "last": {
-    "at": 1796385614,
+    "at": 1796400015,
     "candle": 0,
     "score": 1.75,
     "threshold": 6.0,
@@ -159,9 +158,9 @@
    "blocked": {},
    "errors": {},
    "last": {
-    "at": 1796385614,
+    "at": 1796400015,
     "candle": 0,
-    "score": 1.0,
+    "score": 1.75,
     "threshold": 6.0,
     "regime": "bearish",
     "setup": "",
@@ -173,7 +172,6 @@
      "EMA20 بالای EMA50",
      "شیب EMA50 مثبت",
      "قدرت حرکت مناسب",
-     "حجم تأییدکننده",
      "ساختار ورود",
      "فاصله مناسب از EMA20"
     ],
@@ -195,7 +193,7 @@
    "blocked": {},
    "errors": {},
    "last": {
-    "at": 1796385614,
+    "at": 1796400015,
     "candle": 0,
     "score": 1.75,
     "threshold": 6.0,
@@ -230,9 +228,9 @@
    "blocked": {},
    "errors": {},
    "last": {
-    "at": 1796385614,
+    "at": 1796400015,
     "candle": 0,
-    "score": 0.75,
+    "score": 1.75,
     "threshold": 6.0,
     "regime": "bearish",
     "setup": "",
@@ -244,8 +242,6 @@
      "EMA20 بالای EMA50",
      "شیب EMA50 مثبت",
      "قدرت حرکت مناسب",
-     "حجم تأییدکننده",
-     "حجم حداقلی",
      "ساختار ورود",
      "فاصله مناسب از EMA20"
     ],
@@ -267,9 +263,9 @@
    "blocked": {},
    "errors": {},
    "last": {
-    "at": 1796385614,
+    "at": 1796400015,
     "candle": 0,
-    "score": 0.75,
+    "score": 1.75,
     "threshold": 6.0,
     "regime": "bearish",
     "setup": "",
@@ -281,8 +277,6 @@
      "EMA20 بالای EMA50",
      "شیب EMA50 مثبت",
      "قدرت حرکت مناسب",
-     "حجم تأییدکننده",
-     "حجم حداقلی",
      "ساختار ورود",
      "فاصله مناسب از EMA20"
     ],
@@ -304,9 +298,9 @@
    "blocked": {},
    "errors": {},
    "last": {
-    "at": 1796385614,
+    "at": 1796400015,
     "candle": 0,
-    "score": 0.75,
+    "score": 1.75,
     "threshold": 6.0,
     "regime": "bearish",
     "setup": "",
@@ -318,8 +312,6 @@
      "EMA20 بالای EMA50",
      "شیب EMA50 مثبت",
      "قدرت حرکت مناسب",
-     "حجم تأییدکننده",
-     "حجم حداقلی",
      "ساختار ورود",
      "فاصله مناسب از EMA20"
     ],
@@ -341,9 +333,9 @@
    "blocked": {},
    "errors": {},
    "last": {
-    "at": 1796385614,
+    "at": 1796400015,
     "candle": 0,
-    "score": 1.0,
+    "score": 1.75,
     "threshold": 6.0,
     "regime": "bearish",
     "setup": "",
@@ -355,7 +347,6 @@
      "EMA20 بالای EMA50",
      "شیب EMA50 مثبت",
      "قدرت حرکت مناسب",
-     "حجم تأییدکننده",
      "ساختار ورود",
      "فاصله مناسب از EMA20"
     ],
@@ -377,9 +368,9 @@
    "blocked": {},
    "errors": {},
    "last": {
-    "at": 1796385614,
+    "at": 1796400015,
     "candle": 0,
-    "score": 1.0,
+    "score": 1.75,
     "threshold": 6.0,
     "regime": "bearish",
     "setup": "",
@@ -391,7 +382,6 @@
      "EMA20 بالای EMA50",
      "شیب EMA50 مثبت",
      "قدرت حرکت مناسب",
-     "حجم تأییدکننده",
      "ساختار ورود",
      "فاصله مناسب از EMA20"
     ],
@@ -413,7 +403,7 @@
    "blocked": {},
    "errors": {},
    "last": {
-    "at": 1796385614,
+    "at": 1796400015,
     "candle": 0,
     "score": 0.75,
     "threshold": 6.0,
@@ -450,27 +440,21 @@
    "blocked": {},
    "errors": {},
    "last": {
-    "at": 1796385614,
+    "at": 1796400015,
     "candle": 0,
-    "score": 3.25,
+    "score": 6.0,
     "threshold": 6.0,
     "regime": "bearish",
-    "setup": "",
-    "strategy_ok": false,
+    "setup": "بازگشت به روند",
+    "strategy_ok": true,
     "failed_filters": [
      "رژیم روزانه صعودی",
-     "قیمت بالای EMA200 چهار‌ساعته",
-     "حجم تأییدکننده",
-     "حجم حداقلی",
-     "ساختار ورود",
-     "فاصله مناسب از EMA20"
+     "قیمت بالای EMA200 چهار‌ساعته"
     ],
     "strategy_reasons": [
-     "روند روزانه نزولی است",
-     "الگوی ورود معتبر شکل نگرفته",
-     "امتیاز کیفیت کمتر از حد لازم"
+     "روند روزانه نزولی است"
     ],
-    "decision": "رد شروط استراتژی: رژیم روزانه صعودی؛ قیمت بالای EMA200 چهار‌ساعته؛ حجم تأییدکننده"
+    "decision": "دوره‌ی انتظار پس از ضرر فعال است"
    },
    "last_checked_candle": 0,
    "last_outcome_candle": 0
