@@ -36,37 +36,37 @@
  ],
  "pairs": {
   "BTC/USD": {
-   "last_candle": 1796457600
+   "last_candle": 1796472000
   },
   "ETH/USD": {
-   "last_candle": 1796457600
+   "last_candle": 1796472000
   },
   "SOL/USD": {
-   "last_candle": 1796457600
+   "last_candle": 1796472000
   },
   "XRP/USD": {
-   "last_candle": 1796457600
+   "last_candle": 1796472000
   },
   "ADA/USD": {
-   "last_candle": 1796457600
+   "last_candle": 1796472000
   },
   "LINK/USD": {
-   "last_candle": 1796457600
+   "last_candle": 1796472000
   },
   "AVAX/USD": {
-   "last_candle": 1796457600
+   "last_candle": 1796472000
   },
   "LTC/USD": {
-   "last_candle": 1796457600
+   "last_candle": 1796472000
   },
   "DOT/USD": {
-   "last_candle": 1796457600
+   "last_candle": 1796472000
   },
   "ATOM/USD": {
-   "last_candle": 1796457600
+   "last_candle": 1796472000
   },
   "PAXG/USD": {
-   "last_candle": 1796457600
+   "last_candle": 1796472000
   }
  },
  "cooldown": {
@@ -90,9 +90,9 @@
    "blocked": {},
    "errors": {},
    "last": {
-    "at": 1796472012,
+    "at": 1796486411,
     "candle": 0,
-    "score": 1.75,
+    "score": 1.0,
     "threshold": 6.0,
     "regime": "bearish",
     "setup": "",
@@ -104,6 +104,7 @@
      "شیب EMA50 مثبت",
      "قدرت حرکت مناسب",
      "ساختار ورود",
+     "نوسان اقتصادی",
      "فاصله مناسب از EMA20"
     ],
     "strategy_reasons": [
@@ -123,9 +124,9 @@
    "blocked": {},
    "errors": {},
    "last": {
-    "at": 1796472012,
+    "at": 1796486411,
     "candle": 0,
-    "score": 1.0,
+    "score": 1.75,
     "threshold": 6.0,
     "regime": "bearish",
     "setup": "",
@@ -137,7 +138,6 @@
      "EMA20 بالای EMA50",
      "شیب EMA50 مثبت",
      "قدرت حرکت مناسب",
-     "حجم تأییدکننده",
      "ساختار ورود",
      "فاصله مناسب از EMA20"
     ],
@@ -159,7 +159,7 @@
    "blocked": {},
    "errors": {},
    "last": {
-    "at": 1796472012,
+    "at": 1796486411,
     "candle": 0,
     "score": 1.75,
     "threshold": 6.0,
@@ -194,7 +194,7 @@
    "blocked": {},
    "errors": {},
    "last": {
-    "at": 1796472012,
+    "at": 1796486411,
     "candle": 0,
     "score": 1.75,
     "threshold": 6.0,
@@ -229,9 +229,9 @@
    "blocked": {},
    "errors": {},
    "last": {
-    "at": 1796472012,
+    "at": 1796486411,
     "candle": 0,
-    "score": 1.0,
+    "score": 1.75,
     "threshold": 6.0,
     "regime": "bearish",
     "setup": "",
@@ -243,7 +243,6 @@
      "EMA20 بالای EMA50",
      "شیب EMA50 مثبت",
      "قدرت حرکت مناسب",
-     "حجم تأییدکننده",
      "ساختار ورود",
      "فاصله مناسب از EMA20"
     ],
@@ -265,7 +264,7 @@
    "blocked": {},
    "errors": {},
    "last": {
-    "at": 1796472012,
+    "at": 1796486411,
     "candle": 0,
     "score": 1.75,
     "threshold": 6.0,
@@ -300,9 +299,9 @@
    "blocked": {},
    "errors": {},
    "last": {
-    "at": 1796472012,
+    "at": 1796486411,
     "candle": 0,
-    "score": 1.0,
+    "score": 1.75,
     "threshold": 6.0,
     "regime": "bearish",
     "setup": "",
@@ -314,7 +313,6 @@
      "EMA20 بالای EMA50",
      "شیب EMA50 مثبت",
      "قدرت حرکت مناسب",
-     "حجم تأییدکننده",
      "ساختار ورود",
      "فاصله مناسب از EMA20"
     ],
@@ -336,9 +334,9 @@
    "blocked": {},
    "errors": {},
    "last": {
-    "at": 1796472012,
+    "at": 1796486411,
     "candle": 0,
-    "score": 1.0,
+    "score": 1.75,
     "threshold": 6.0,
     "regime": "bearish",
     "setup": "",
@@ -350,7 +348,6 @@
      "EMA20 بالای EMA50",
      "شیب EMA50 مثبت",
      "قدرت حرکت مناسب",
-     "حجم تأییدکننده",
      "ساختار ورود",
      "فاصله مناسب از EMA20"
     ],
@@ -372,7 +369,7 @@
    "blocked": {},
    "errors": {},
    "last": {
-    "at": 1796472012,
+    "at": 1796486411,
     "candle": 0,
     "score": 1.0,
     "threshold": 6.0,
@@ -408,9 +405,9 @@
    "blocked": {},
    "errors": {},
    "last": {
-    "at": 1796472012,
+    "at": 1796486411,
     "candle": 0,
-    "score": 0.75,
+    "score": 1.0,
     "threshold": 6.0,
     "regime": "bearish",
     "setup": "",
@@ -423,7 +420,6 @@
      "شیب EMA50 مثبت",
      "قدرت حرکت مناسب",
      "حجم تأییدکننده",
-     "حجم حداقلی",
      "ساختار ورود",
      "فاصله مناسب از EMA20"
     ],
@@ -445,7 +441,7 @@
    "blocked": {},
    "errors": {},
    "last": {
-    "at": 1796472012,
+    "at": 1796486411,
     "candle": 0,
     "score": 4.25,
     "threshold": 6.0,
