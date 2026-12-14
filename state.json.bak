@@ -3,7 +3,24 @@
  "kind": "shared-wallet-long",
  "balance": 980.8835402113223,
  "peak": 1000.0,
- "open": {},
+ "open": {
+  "LTC/USD": {
+   "dir": "LONG",
+   "entry": 40.528349999999996,
+   "sl": 37.46197319722733,
+   "sl0": 37.46197319722733,
+   "tp": null,
+   "size": 90.19890206695473,
+   "atr": 1.0221256009242214,
+   "best": 40.528349999999996,
+   "checked": 0,
+   "opened": 1797278413.1198242,
+   "balance_before": 980.8835402113223,
+   "risk0": 7.356626551584917,
+   "setup": "آمادگی شکست",
+   "notified_sl": 37.46197319722733
+  }
+ },
  "history": [
   {
    "pair": "SOL/USD",
@@ -50,37 +67,37 @@
  ],
  "pairs": {
   "BTC/USD": {
-   "last_candle": 1797249600
+   "last_candle": 1797264000
   },
   "ETH/USD": {
-   "last_candle": 1797249600
+   "last_candle": 1797264000
   },
   "SOL/USD": {
-   "last_candle": 1797249600
+   "last_candle": 1797264000
   },
   "XRP/USD": {
-   "last_candle": 1797249600
+   "last_candle": 1797264000
   },
   "ADA/USD": {
-   "last_candle": 1797249600
+   "last_candle": 1797264000
   },
   "LINK/USD": {
-   "last_candle": 1797249600
+   "last_candle": 1797264000
   },
   "AVAX/USD": {
-   "last_candle": 1797249600
+   "last_candle": 1797264000
   },
   "LTC/USD": {
-   "last_candle": 1797249600
+   "last_candle": 1797264000
   },
   "DOT/USD": {
-   "last_candle": 1797249600
+   "last_candle": 1797264000
   },
   "ATOM/USD": {
-   "last_candle": 1797249600
+   "last_candle": 1797264000
   },
   "PAXG/USD": {
-   "last_candle": 1797249600
+   "last_candle": 1797264000
   }
  },
  "cooldown": {
@@ -104,7 +121,7 @@
    "blocked": {},
    "errors": {},
    "last": {
-    "at": 1797264019,
+    "at": 1797278413,
     "candle": 0,
     "score": 1.75,
     "threshold": 6.0,
@@ -137,9 +154,9 @@
    "blocked": {},
    "errors": {},
    "last": {
-    "at": 1797264019,
+    "at": 1797278413,
     "candle": 0,
-    "score": 2.5,
+    "score": 1.75,
     "threshold": 6.0,
     "regime": "bearish",
     "setup": "",
@@ -151,7 +168,8 @@
      "EMA20 بالای EMA50",
      "شیب EMA50 مثبت",
      "قدرت حرکت مناسب",
-     "ساختار ورود"
+     "ساختار ورود",
+     "فاصله مناسب از EMA20"
     ],
     "strategy_reasons": [
      "روند روزانه نزولی است",
@@ -171,9 +189,9 @@
    "blocked": {},
    "errors": {},
    "last": {
-    "at": 1797264019,
+    "at": 1797278413,
     "candle": 0,
-    "score": 2.5,
+    "score": 1.75,
     "threshold": 6.0,
     "regime": "bearish",
     "setup": "",
@@ -185,7 +203,8 @@
      "EMA20 بالای EMA50",
      "شیب EMA50 مثبت",
      "قدرت حرکت مناسب",
-     "ساختار ورود"
+     "ساختار ورود",
+     "فاصله مناسب از EMA20"
     ],
     "strategy_reasons": [
      "روند روزانه نزولی است",
@@ -205,7 +224,7 @@
    "blocked": {},
    "errors": {},
    "last": {
-    "at": 1797264019,
+    "at": 1797278413,
     "candle": 0,
     "score": 1.75,
     "threshold": 6.0,
@@ -240,7 +259,42 @@
    "blocked": {},
    "errors": {},
    "last": {
-    "at": 1797264019,
+    "at": 1797278413,
+    "candle": 0,
+    "score": 1.75,
+    "threshold": 6.0,
+    "regime": "bearish",
+    "setup": "",
+    "strategy_ok": false,
+    "failed_filters": [
+     "رژیم روزانه صعودی",
+     "همراهی با روند BTC",
+     "قیمت بالای EMA200 چهار‌ساعته",
+     "EMA20 بالای EMA50",
+     "شیب EMA50 مثبت",
+     "قدرت حرکت مناسب",
+     "ساختار ورود",
+     "فاصله مناسب از EMA20"
+    ],
+    "strategy_reasons": [
+     "روند روزانه نزولی است",
+     "روند روزانه BTC ضعیف است",
+     "الگوی ورود معتبر شکل نگرفته",
+     "امتیاز کیفیت کمتر از حد لازم"
+    ],
+    "decision": "رد شروط استراتژی: رژیم روزانه صعودی؛ همراهی با روند BTC؛ قیمت بالای EMA200 چهار‌ساعته"
+   },
+   "last_checked_candle": 0,
+   "last_outcome_candle": 0
+  },
+  "LINK/USD": {
+   "checks": 0,
+   "strategy_pass": 0,
+   "entries": 0,
+   "blocked": {},
+   "errors": {},
+   "last": {
+    "at": 1797278413,
     "candle": 0,
     "score": 1.0,
     "threshold": 6.0,
@@ -269,42 +323,6 @@
    "last_checked_candle": 0,
    "last_outcome_candle": 0
   },
-  "LINK/USD": {
-   "checks": 0,
-   "strategy_pass": 0,
-   "entries": 0,
-   "blocked": {},
-   "errors": {},
-   "last": {
-    "at": 1797264019,
-    "candle": 0,
-    "score": 1.5,
-    "threshold": 6.0,
-    "regime": "bearish",
-    "setup": "",
-    "strategy_ok": false,
-    "failed_filters": [
-     "رژیم روزانه صعودی",
-     "همراهی با روند BTC",
-     "قیمت بالای EMA200 چهار‌ساعته",
-     "EMA20 بالای EMA50",
-     "شیب EMA50 مثبت",
-     "قدرت حرکت مناسب",
-     "حجم تأییدکننده",
-     "حجم حداقلی",
-     "ساختار ورود"
-    ],
-    "strategy_reasons": [
-     "روند روزانه نزولی است",
-     "روند روزانه BTC ضعیف است",
-     "الگوی ورود معتبر شکل نگرفته",
-     "امتیاز کیفیت کمتر از حد لازم"
-    ],
-    "decision": "رد شروط استراتژی: رژیم روزانه صعودی؛ همراهی با روند BTC؛ قیمت بالای EMA200 چهار‌ساعته"
-   },
-   "last_checked_candle": 0,
-   "last_outcome_candle": 0
-  },
   "AVAX/USD": {
    "checks": 0,
    "strategy_pass": 0,
@@ -312,9 +330,9 @@
    "blocked": {},
    "errors": {},
    "last": {
-    "at": 1797264019,
+    "at": 1797278413,
     "candle": 0,
-    "score": 1.5,
+    "score": 1.0,
     "threshold": 6.0,
     "regime": "bearish",
     "setup": "",
@@ -327,8 +345,8 @@
      "شیب EMA50 مثبت",
      "قدرت حرکت مناسب",
      "حجم تأییدکننده",
-     "حجم حداقلی",
-     "ساختار ورود"
+     "ساختار ورود",
+     "فاصله مناسب از EMA20"
     ],
     "strategy_reasons": [
      "روند روزانه نزولی است",
@@ -348,28 +366,23 @@
    "blocked": {},
    "errors": {},
    "last": {
-    "at": 1797264019,
+    "at": 1797278413,
     "candle": 0,
-    "score": 4.0,
+    "score": 6.0,
     "threshold": 6.0,
     "regime": "bearish",
-    "setup": "",
-    "strategy_ok": false,
+    "setup": "آمادگی شکست",
+    "strategy_ok": true,
     "failed_filters": [
      "رژیم روزانه صعودی",
      "همراهی با روند BTC",
-     "قیمت بالای EMA200 چهار‌ساعته",
-     "حجم تأییدکننده",
-     "حجم حداقلی",
-     "ساختار ورود"
+     "قیمت بالای EMA200 چهار‌ساعته"
     ],
     "strategy_reasons": [
      "روند روزانه نزولی است",
-     "روند روزانه BTC ضعیف است",
-     "الگوی ورود معتبر شکل نگرفته",
-     "امتیاز کیفیت کمتر از حد لازم"
+     "روند روزانه BTC ضعیف است"
     ],
-    "decision": "رد شروط استراتژی: رژیم روزانه صعودی؛ همراهی با روند BTC؛ قیمت بالای EMA200 چهار‌ساعته"
+    "decision": "ورود مجازی باز شد"
    },
    "last_checked_candle": 0,
    "last_outcome_candle": 0
@@ -381,9 +394,9 @@
    "blocked": {},
    "errors": {},
    "last": {
-    "at": 1797264019,
+    "at": 1797278413,
     "candle": 0,
-    "score": 3.0,
+    "score": 2.5,
     "threshold": 6.0,
     "regime": "bearish",
     "setup": "",
@@ -394,8 +407,8 @@
      "قیمت بالای EMA200 چهار‌ساعته",
      "EMA20 بالای EMA50",
      "حجم تأییدکننده",
-     "حجم حداقلی",
-     "ساختار ورود"
+     "ساختار ورود",
+     "فاصله مناسب از EMA20"
     ],
     "strategy_reasons": [
      "روند روزانه نزولی است",
@@ -415,9 +428,9 @@
    "blocked": {},
    "errors": {},
    "last": {
-    "at": 1797264019,
+    "at": 1797278413,
     "candle": 0,
-    "score": 2.75,
+    "score": 1.75,
     "threshold": 6.0,
     "regime": "bearish",
     "setup": "",
@@ -428,8 +441,9 @@
      "قیمت بالای EMA200 چهار‌ساعته",
      "EMA20 بالای EMA50",
      "شیب EMA50 مثبت",
-     "حجم تأییدکننده",
-     "ساختار ورود"
+     "قدرت حرکت مناسب",
+     "ساختار ورود",
+     "فاصله مناسب از EMA20"
     ],
     "strategy_reasons": [
      "روند روزانه نزولی است",
@@ -449,9 +463,9 @@
    "blocked": {},
    "errors": {},
    "last": {
-    "at": 1797264019,
+    "at": 1797278413,
     "candle": 0,
-    "score": 1.0,
+    "score": 0.25,
     "threshold": 6.0,
     "regime": "bearish",
     "setup": "",
@@ -462,6 +476,7 @@
      "EMA20 بالای EMA50",
      "شیب EMA50 مثبت",
      "قدرت حرکت مناسب",
+     "حجم تأییدکننده",
      "ساختار ورود",
      "نوسان اقتصادی",
      "فاصله مناسب از EMA20"
