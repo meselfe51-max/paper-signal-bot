@@ -1,6 +1,7 @@
 import unittest
+from unittest.mock import patch
 from laboratory.regimes import classify_regime
-from laboratory.strategies import STRATEGIES
+from laboratory.strategies import STRATEGIES, regime_adaptive
 from laboratory.analysis import build_report, select_strategy
 from laboratory.engine import simulate_asset
 
@@ -54,6 +55,42 @@ class CompetitionLabTests(unittest.TestCase):
         self.assertIsNone(select_strategy(trades, "bullish_normal", as_of=3, min_trades=2))
         many = [{"strategy": "A", "regime": "bullish_normal", "closed": i, "r": .2} for i in range(1, 15)]
         self.assertEqual(select_strategy(many, "bullish_normal", as_of=20, min_trades=12), "A")
+
+
+    def test_regime_adaptive_abstains_in_bearish_transition_and_unknown(self):
+        candles = rising(80)
+        for trend in ("bearish", "transition", "unknown"):
+            with self.subTest(trend=trend):
+                self.assertFalse(regime_adaptive(
+                    candles, {"trend": trend, "volatility": "normal", "regime": f"{trend}_normal"}
+                ))
+
+    def test_regime_adaptive_routes_bullish_conditions(self):
+        candles = rising(80)
+        with patch("laboratory.strategies.trend_following", return_value=True):
+            self.assertTrue(regime_adaptive(
+                candles, {"trend": "bullish", "volatility": "normal", "regime": "bullish_normal"}
+            ))
+        with patch("laboratory.strategies.breakout", return_value=True), \
+             patch("laboratory.strategies.momentum", return_value=True):
+            self.assertTrue(regime_adaptive(
+                candles, {"trend": "bullish", "volatility": "high", "regime": "bullish_high"}
+            ))
+
+    def test_regime_adaptive_requires_confirmed_range_rebound(self):
+        candles = rising(80)
+        candles[-1]["o"] = candles[-1]["c"] + 1.0
+        with patch("laboratory.strategies.range_rotation", return_value=False), \
+             patch("laboratory.strategies.mean_reversion", return_value=True):
+            self.assertFalse(regime_adaptive(
+                candles, {"trend": "sideways", "volatility": "normal", "regime": "sideways_normal"}
+            ))
+        candles[-1]["o"] = candles[-1]["c"] - 1.0
+        with patch("laboratory.strategies.range_rotation", return_value=False), \
+             patch("laboratory.strategies.mean_reversion", return_value=True):
+            self.assertTrue(regime_adaptive(
+                candles, {"trend": "sideways", "volatility": "normal", "regime": "sideways_normal"}
+            ))
 
     def test_simulator_does_not_reenter_at_open_after_intrabar_exit(self):
         candles = []

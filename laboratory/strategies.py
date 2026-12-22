@@ -134,6 +134,46 @@ def existing_adaptive(c, regime, btc_up=None, pair_name="BTC/USD"):
     return bool(result.get("ok"))
 
 
+
+def regime_adaptive(c, regime):
+    """Regime-routed long-only candidate; research only, abstains in hostile/uncertain regimes."""
+    trend = regime.get("trend", "unknown")
+    volatility = regime.get("volatility", "unknown")
+    if len(c) < 55 or volatility == "unknown":
+        return False
+
+    # A long-only system should not force entries during a confirmed downtrend
+    # or while the market structure is transitioning.
+    if trend in {"bearish", "transition", "unknown"}:
+        return False
+
+    if trend == "bullish":
+        if volatility == "high":
+            # In high volatility, require both a volume-aware breakout and
+            # independent positive price momentum.
+            return breakout(c, regime) and momentum(c, regime)
+        # In normal/quiet bullish conditions, accept either a trend pullback
+        # reclaim, or a breakout that is independently supported by momentum.
+        return trend_following(c, regime) or (
+            breakout(c, regime) and momentum(c, regime)
+        )
+
+    if trend == "sideways":
+        if volatility == "high":
+            return False
+        # Range entries need a visible rebound confirmation; do not buy a
+        # falling candle simply because it looks statistically oversold.
+        bounced = (
+            c[-1]["c"] > c[-1]["o"]
+            and c[-1]["c"] > c[-2]["c"]
+        )
+        return range_rotation(c, regime) or (
+            bounced and mean_reversion(c, regime)
+        )
+
+    return False
+
+
 STRATEGIES = {
     "trend_following": trend_following,
     "mean_reversion": mean_reversion,
@@ -142,4 +182,5 @@ STRATEGIES = {
     "volatility_expansion": volatility_expansion,
     "range_rotation": range_rotation,
     "existing_adaptive_baseline": existing_adaptive,
+    "regime_adaptive": regime_adaptive,
 }

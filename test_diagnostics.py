@@ -20,6 +20,21 @@ class EntryDiagnosticsTests(unittest.TestCase):
         self.assertEqual(item["strategy_pass"], 1)
         self.assertEqual(item["entries"], 1)
 
+
+    def test_real_strategy_result_gets_candle_timestamp_for_counters(self):
+        state = {"diagnostics": {}}
+        result = bot.attach_signal_candle({
+            "score": 7.0, "regime": "bullish", "setup": "breakout",
+            "ok": True, "filters": [], "reasons": []
+        }, 1797926400)
+        bot.record_diagnostic(state, "BTC/USD", result, 1797926416,
+                              "ورود مجازی باز شد", True)
+        item = state["diagnostics"]["BTC/USD"]
+        self.assertEqual(item["last"]["candle"], 1797926400)
+        self.assertEqual(item["checks"], 1)
+        self.assertEqual(item["strategy_pass"], 1)
+        self.assertEqual(item["entries"], 1)
+
     def test_blocker_and_rejected_filters_are_recorded(self):
         state = {"diagnostics": {}}
         result = {

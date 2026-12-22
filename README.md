@@ -48,6 +48,9 @@ The report's `data` section records the file used, first/last timestamp, raw can
 - `volatility_expansion`
 - `range_rotation`
 - `existing_adaptive_baseline` — current strategy, unchanged, as benchmark
+- `regime_adaptive` — experimental regime-routed long-only candidate
+
+The experimental `regime_adaptive` candidate routes by the causal regime label: in bullish conditions it requires a trend-reclaim or a breakout with momentum confirmation; in sideways conditions it only considers a confirmed rebound; it abstains in bearish, transition, unknown, and high-volatility range conditions. It is an experiment, not a proven profitable strategy, and is not connected to the main Telegram bot. It must pass chronological out-of-sample and stressed-cost tests before any consideration for the main paper bot.
 
 Each strategy/asset pair receives its own $1,000 virtual account. No contestant can read or alter another contestant's balance, positions or signals. All use the same candles, closed-candle signal timing, next-open fill, fee, slippage, position sizing, stop, target and time limit. If stop and target are both touched in one candle, stop is assumed first. This first experiment holds execution and exits constant to isolate entry logic; exit-rule competitions should be a separately versioned second experiment.
 
