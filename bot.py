@@ -376,7 +376,13 @@ def step_trade(t, hi, lo, done, op=None):
     if lo <= t["sl"]:
         fill = t["sl"] if (op is None or op >= t["sl"]) else op
         moved = t["sl"] > t["sl0"] + 1e-12
-        return fill, ("استاپ متحرک (سود یا ضرر کمتر قفل شده بود)" if moved else "رسیدن به حد ضرر"), True
+        if not moved:
+            reason = "رسیدن به حد ضرر"
+        elif fill > t["entry"]:
+            reason = "استاپ متحرک بالاتر از قیمت ورود"
+        else:
+            reason = "استاپ متحرک، اما هنوز پایین‌تر از قیمت ورود"
+        return fill, reason, True
     tp = t.get("tp")
     if tp and hi >= tp:   # old trades opened by earlier versions may still have a target
         return tp, "رسیدن به حد سود", False
@@ -452,6 +458,13 @@ def status_text(res):
     failed = [label for label, ok in res["filters"] if not ok]
     return ("نیازمند تأیید عوامل دیگر" if not failed else "امتیاز ناکافی: " + "، ".join(failed[:2])) + score_txt
 
+
+
+def attach_signal_candle(res, candle_ts):
+    """Attach the closed candle timestamp so diagnostic counters can deduplicate correctly."""
+    result = dict(res)
+    result["candle"] = int(candle_ts)
+    return result
 
 
 def record_diagnostic(st, name, res, now, reason, new_candle):
@@ -872,7 +885,7 @@ def market_cycle(st, now, msgs, report_due, today):
                 b = btc_up()
                 if b is None:
                     raise RuntimeError("وضعیت BTC نامشخص است")
-            res = analyze(closed, get_daily(pair), b, name)
+            res = attach_signal_candle(analyze(closed, get_daily(pair), b, name), last["t"])
         except Exception as e:  # noqa
             print(f"[ERROR] analyze {name}: {e}")  # candle not marked as seen: retried next run
             record_diagnostic_error(st, name, now, e, last.get("t", 0))
