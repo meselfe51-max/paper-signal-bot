@@ -13,7 +13,7 @@
    "size": 96.04291403226873,
    "atr": 0.9932976700500024,
    "best": 42.62,
-   "checked": 1798092000,
+   "checked": 1798095600,
    "opened": 1798056018.365162,
    "balance_before": 971.5356199791541,
    "risk0": 7.286517149843656,
@@ -109,37 +109,37 @@
  ],
  "pairs": {
   "BTC/USD": {
-   "last_candle": 1798070400
+   "last_candle": 1798084800
   },
   "ETH/USD": {
-   "last_candle": 1798070400
+   "last_candle": 1798084800
   },
   "SOL/USD": {
-   "last_candle": 1798070400
+   "last_candle": 1798084800
   },
   "XRP/USD": {
-   "last_candle": 1798070400
+   "last_candle": 1798084800
   },
   "ADA/USD": {
-   "last_candle": 1798070400
+   "last_candle": 1798084800
   },
   "LINK/USD": {
-   "last_candle": 1798070400
+   "last_candle": 1798084800
   },
   "AVAX/USD": {
-   "last_candle": 1798070400
+   "last_candle": 1798084800
   },
   "LTC/USD": {
-   "last_candle": 1798070400
+   "last_candle": 1798084800
   },
   "DOT/USD": {
-   "last_candle": 1798070400
+   "last_candle": 1798084800
   },
   "ATOM/USD": {
-   "last_candle": 1798070400
+   "last_candle": 1798084800
   },
   "PAXG/USD": {
-   "last_candle": 1798070400
+   "last_candle": 1798084800
   }
  },
  "cooldown": {
@@ -159,18 +159,18 @@
  "btc_warn": false,
  "diagnostics": {
   "BTC/USD": {
-   "checks": 11,
+   "checks": 12,
    "strategy_pass": 0,
    "entries": 0,
    "blocked": {
     "رد شروط استراتژی: رژیم روزانه صعودی؛ قیمت بالای EMA200 چهار‌ساعته؛ EMA20 بالای EMA50": 7,
     "رد شروط استراتژی: رژیم روزانه صعودی؛ قیمت بالای EMA200 چهار‌ساعته؛ ساختار ورود": 1,
-    "رد شروط استراتژی: رژیم روزانه صعودی؛ قیمت بالای EMA200 چهار‌ساعته؛ حجم تأییدکننده": 3
+    "رد شروط استراتژی: رژیم روزانه صعودی؛ قیمت بالای EMA200 چهار‌ساعته؛ حجم تأییدکننده": 4
    },
    "errors": {},
    "last": {
-    "at": 1798084823,
-    "candle": 1798070400,
+    "at": 1798099233,
+    "candle": 1798084800,
     "score": 4.0,
     "threshold": 6.0,
     "regime": "bearish",
@@ -190,20 +190,20 @@
     ],
     "decision": "رد شروط استراتژی: رژیم روزانه صعودی؛ قیمت بالای EMA200 چهار‌ساعته؛ حجم تأییدکننده"
    },
-   "last_checked_candle": 1798070400,
-   "last_outcome_candle": 1798070400
+   "last_checked_candle": 1798084800,
+   "last_outcome_candle": 1798084800
   },
   "ETH/USD": {
-   "checks": 11,
+   "checks": 12,
    "strategy_pass": 0,
    "entries": 0,
    "blocked": {
-    "رد شروط استراتژی: رژیم روزانه صعودی؛ همراهی با روند BTC؛ قیمت بالای EMA200 چهار‌ساعته": 11
+    "رد شروط استراتژی: رژیم روزانه صعودی؛ همراهی با روند BTC؛ قیمت بالای EMA200 چهار‌ساعته": 12
    },
    "errors": {},
    "last": {
-    "at": 1798084823,
-    "candle": 1798070400,
+    "at": 1798099233,
+    "candle": 1798084800,
     "score": 4.0,
     "threshold": 6.0,
     "regime": "bearish",
@@ -225,20 +225,20 @@
     ],
     "decision": "رد شروط استراتژی: رژیم روزانه صعودی؛ همراهی با روند BTC؛ قیمت بالای EMA200 چهار‌ساعته"
    },
-   "last_checked_candle": 1798070400,
-   "last_outcome_candle": 1798070400
+   "last_checked_candle": 1798084800,
+   "last_outcome_candle": 1798084800
   },
   "SOL/USD": {
-   "checks": 11,
+   "checks": 12,
    "strategy_pass": 0,
    "entries": 0,
    "blocked": {
-    "رد شروط استراتژی: رژیم روزانه صعودی؛ همراهی با روند BTC؛ قیمت بالای EMA200 چهار‌ساعته": 11
+    "رد شروط استراتژی: رژیم روزانه صعودی؛ همراهی با روند BTC؛ قیمت بالای EMA200 چهار‌ساعته": 12
    },
    "errors": {},
    "last": {
-    "at": 1798084823,
-    "candle": 1798070400,
+    "at": 1798099233,
+    "candle": 1798084800,
     "score": 4.0,
     "threshold": 6.0,
     "regime": "bearish",
@@ -260,20 +260,20 @@
     ],
     "decision": "رد شروط استراتژی: رژیم روزانه صعودی؛ همراهی با روند BTC؛ قیمت بالای EMA200 چهار‌ساعته"
    },
-   "last_checked_candle": 1798070400,
-   "last_outcome_candle": 1798070400
+   "last_checked_candle": 1798084800,
+   "last_outcome_candle": 1798084800
   },
   "XRP/USD": {
-   "checks": 11,
+   "checks": 12,
    "strategy_pass": 0,
    "entries": 0,
    "blocked": {
-    "رد شروط استراتژی: رژیم روزانه صعودی؛ همراهی با روند BTC؛ قیمت بالای EMA200 چهار‌ساعته": 11
+    "رد شروط استراتژی: رژیم روزانه صعودی؛ همراهی با روند BTC؛ قیمت بالای EMA200 چهار‌ساعته": 12
    },
    "errors": {},
    "last": {
-    "at": 1798084823,
-    "candle": 1798070400,
+    "at": 1798099233,
+    "candle": 1798084800,
     "score": 3.0,
     "threshold": 6.0,
     "regime": "bearish",
@@ -296,20 +296,20 @@
     ],
     "decision": "رد شروط استراتژی: رژیم روزانه صعودی؛ همراهی با روند BTC؛ قیمت بالای EMA200 چهار‌ساعته"
    },
-   "last_checked_candle": 1798070400,
-   "last_outcome_candle": 1798070400
+   "last_checked_candle": 1798084800,
+   "last_outcome_candle": 1798084800
   },
   "ADA/USD": {
-   "checks": 11,
+   "checks": 12,
    "strategy_pass": 0,
    "entries": 0,
    "blocked": {
-    "رد شروط استراتژی: رژیم روزانه صعودی؛ همراهی با روند BTC؛ قیمت بالای EMA200 چهار‌ساعته": 11
+    "رد شروط استراتژی: رژیم روزانه صعودی؛ همراهی با روند BTC؛ قیمت بالای EMA200 چهار‌ساعته": 12
    },
    "errors": {},
    "last": {
-    "at": 1798084823,
-    "candle": 1798070400,
+    "at": 1798099233,
+    "candle": 1798084800,
     "score": 2.5,
     "threshold": 6.0,
     "regime": "bearish",
@@ -333,20 +333,20 @@
     ],
     "decision": "رد شروط استراتژی: رژیم روزانه صعودی؛ همراهی با روند BTC؛ قیمت بالای EMA200 چهار‌ساعته"
    },
-   "last_checked_candle": 1798070400,
-   "last_outcome_candle": 1798070400
+   "last_checked_candle": 1798084800,
+   "last_outcome_candle": 1798084800
   },
   "LINK/USD": {
-   "checks": 11,
+   "checks": 12,
    "strategy_pass": 0,
    "entries": 0,
    "blocked": {
-    "رد شروط استراتژی: رژیم روزانه صعودی؛ همراهی با روند BTC؛ قیمت بالای EMA200 چهار‌ساعته": 11
+    "رد شروط استراتژی: رژیم روزانه صعودی؛ همراهی با روند BTC؛ قیمت بالای EMA200 چهار‌ساعته": 12
    },
    "errors": {},
    "last": {
-    "at": 1798084823,
-    "candle": 1798070400,
+    "at": 1798099233,
+    "candle": 1798084800,
     "score": 4.0,
     "threshold": 6.0,
     "regime": "bearish",
@@ -368,20 +368,20 @@
     ],
     "decision": "رد شروط استراتژی: رژیم روزانه صعودی؛ همراهی با روند BTC؛ قیمت بالای EMA200 چهار‌ساعته"
    },
-   "last_checked_candle": 1798070400,
-   "last_outcome_candle": 1798070400
+   "last_checked_candle": 1798084800,
+   "last_outcome_candle": 1798084800
   },
   "AVAX/USD": {
-   "checks": 11,
+   "checks": 12,
    "strategy_pass": 0,
    "entries": 0,
    "blocked": {
-    "رد شروط استراتژی: رژیم روزانه صعودی؛ همراهی با روند BTC؛ قیمت بالای EMA200 چهار‌ساعته": 11
+    "رد شروط استراتژی: رژیم روزانه صعودی؛ همراهی با روند BTC؛ قیمت بالای EMA200 چهار‌ساعته": 12
    },
    "errors": {},
    "last": {
-    "at": 1798084823,
-    "candle": 1798070400,
+    "at": 1798099233,
+    "candle": 1798084800,
     "score": 2.5,
     "threshold": 6.0,
     "regime": "bearish",
@@ -405,22 +405,22 @@
     ],
     "decision": "رد شروط استراتژی: رژیم روزانه صعودی؛ همراهی با روند BTC؛ قیمت بالای EMA200 چهار‌ساعته"
    },
-   "last_checked_candle": 1798070400,
-   "last_outcome_candle": 1798070400
+   "last_checked_candle": 1798084800,
+   "last_outcome_candle": 1798084800
   },
   "LTC/USD": {
-   "checks": 11,
+   "checks": 12,
    "strategy_pass": 1,
    "entries": 1,
    "blocked": {
     "رد شروط استراتژی: رژیم روزانه صعودی؛ همراهی با روند BTC؛ قدرت حرکت مناسب": 4,
     "رد شروط استراتژی: رژیم روزانه صعودی؛ همراهی با روند BTC؛ قیمت بالای EMA200 چهار‌ساعته": 4,
-    "برای این ارز معامله‌ی مجازی باز وجود دارد": 2
+    "برای این ارز معامله‌ی مجازی باز وجود دارد": 3
    },
    "errors": {},
    "last": {
-    "at": 1798084823,
-    "candle": 1798070400,
+    "at": 1798099233,
+    "candle": 1798084800,
     "score": 5.25,
     "threshold": 6.0,
     "regime": "bearish",
@@ -441,20 +441,20 @@
     ],
     "decision": "برای این ارز معامله‌ی مجازی باز وجود دارد"
    },
-   "last_checked_candle": 1798070400,
-   "last_outcome_candle": 1798070400
+   "last_checked_candle": 1798084800,
+   "last_outcome_candle": 1798084800
   },
   "DOT/USD": {
-   "checks": 11,
+   "checks": 12,
    "strategy_pass": 0,
    "entries": 0,
    "blocked": {
-    "رد شروط استراتژی: رژیم روزانه صعودی؛ همراهی با روند BTC؛ قیمت بالای EMA200 چهار‌ساعته": 11
+    "رد شروط استراتژی: رژیم روزانه صعودی؛ همراهی با روند BTC؛ قیمت بالای EMA200 چهار‌ساعته": 12
    },
    "errors": {},
    "last": {
-    "at": 1798084823,
-    "candle": 1798070400,
+    "at": 1798099233,
+    "candle": 1798084800,
     "score": 2.5,
     "threshold": 6.0,
     "regime": "bearish",
@@ -478,24 +478,24 @@
     ],
     "decision": "رد شروط استراتژی: رژیم روزانه صعودی؛ همراهی با روند BTC؛ قیمت بالای EMA200 چهار‌ساعته"
    },
-   "last_checked_candle": 1798070400,
-   "last_outcome_candle": 1798070400
+   "last_checked_candle": 1798084800,
+   "last_outcome_candle": 1798084800
   },
   "ATOM/USD": {
-   "checks": 11,
+   "checks": 12,
    "strategy_pass": 0,
    "entries": 0,
    "blocked": {
-    "رد شروط استراتژی: رژیم روزانه صعودی؛ همراهی با روند BTC؛ قیمت بالای EMA200 چهار‌ساعته": 11
+    "رد شروط استراتژی: رژیم روزانه صعودی؛ همراهی با روند BTC؛ قیمت بالای EMA200 چهار‌ساعته": 12
    },
    "errors": {},
    "last": {
-    "at": 1798084823,
-    "candle": 1798070400,
-    "score": 3.0,
+    "at": 1798099233,
+    "candle": 1798084800,
+    "score": 4.0,
     "threshold": 6.0,
     "regime": "bearish",
-    "setup": "",
+    "setup": "بازگشت به روند",
     "strategy_ok": false,
     "failed_filters": [
      "رژیم روزانه صعودی",
@@ -503,31 +503,29 @@
      "قیمت بالای EMA200 چهار‌ساعته",
      "EMA20 بالای EMA50",
      "حجم تأییدکننده",
-     "حجم حداقلی",
-     "ساختار ورود"
+     "حجم حداقلی"
     ],
     "strategy_reasons": [
      "روند روزانه نزولی است",
      "روند روزانه BTC ضعیف است",
-     "الگوی ورود معتبر شکل نگرفته",
      "امتیاز کیفیت کمتر از حد لازم"
     ],
     "decision": "رد شروط استراتژی: رژیم روزانه صعودی؛ همراهی با روند BTC؛ قیمت بالای EMA200 چهار‌ساعته"
    },
-   "last_checked_candle": 1798070400,
-   "last_outcome_candle": 1798070400
+   "last_checked_candle": 1798084800,
+   "last_outcome_candle": 1798084800
   },
   "PAXG/USD": {
-   "checks": 11,
+   "checks": 12,
    "strategy_pass": 0,
    "entries": 0,
    "blocked": {
-    "رد شروط استراتژی: رژیم روزانه صعودی؛ قیمت بالای EMA200 چهار‌ساعته؛ EMA20 بالای EMA50": 11
+    "رد شروط استراتژی: رژیم روزانه صعودی؛ قیمت بالای EMA200 چهار‌ساعته؛ EMA20 بالای EMA50": 12
    },
    "errors": {},
    "last": {
-    "at": 1798084823,
-    "candle": 1798070400,
+    "at": 1798099233,
+    "candle": 1798084800,
     "score": 1.75,
     "threshold": 6.0,
     "regime": "bearish",
@@ -550,8 +548,8 @@
     ],
     "decision": "رد شروط استراتژی: رژیم روزانه صعودی؛ قیمت بالای EMA200 چهار‌ساعته؛ EMA20 بالای EMA50"
    },
-   "last_checked_candle": 1798070400,
-   "last_outcome_candle": 1798070400
+   "last_checked_candle": 1798084800,
+   "last_outcome_candle": 1798084800
   }
  },
  "tg_commands_version": 1
