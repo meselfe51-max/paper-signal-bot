@@ -1,26 +1,9 @@
 {
  "v": 3,
  "kind": "shared-wallet-long",
- "balance": 965.0810557037919,
+ "balance": 960.9701287013942,
  "peak": 1000.0,
- "open": {
-  "ETH/USD": {
-   "dir": "LONG",
-   "entry": 1610.4765449999998,
-   "sl": 1509.456855582322,
-   "sl0": 1503.343400582322,
-   "tp": null,
-   "size": 100.61104632495766,
-   "atr": 35.71104813922592,
-   "best": 1616.59,
-   "checked": 1798534800,
-   "opened": 1798200016.8558855,
-   "balance_before": 971.5356199791541,
-   "risk0": 7.286517149843656,
-   "setup": "شکست سقف میان‌مدت",
-   "notified_sl": 1503.343400582322
-  }
- },
+ "open": {},
  "history": [
   {
    "pair": "SOL/USD",
@@ -119,6 +102,16 @@
    "closed": 1798475235,
    "why": "استاپ متحرک، اما هنوز پایین‌تر از قیمت ورود",
    "pct": -0.6643672288104788
+  },
+  {
+   "pair": "ETH/USD",
+   "entry": 1610.4765449999998,
+   "exit": 1555.080681,
+   "net": -4.110927002397691,
+   "why": "فیلتر BTC خاموش است (BTC زیر میانگین ۱۰۰ روزه)",
+   "balance": 960.9701287013942,
+   "opened": 1798200016,
+   "closed": 1798540217
   }
  ],
  "pairs": {
@@ -589,5 +582,115 @@
    "last_outcome_candle": 1798516800
   }
  },
- "tg_commands_version": 1
+ "tg_commands_version": 2,
+ "signal_day": 1798416000,
+ "analysis": {
+  "BTC/USD": {
+   "score": 0.26851851851851855,
+   "donchian": 0.2222222222222222,
+   "momentum": 0.3333333333333333,
+   "sma": 0.25,
+   "vol": 0.6926030251728178,
+   "close": 48968.4,
+   "exit_level": 49416.55,
+   "weight": 0.0
+  },
+  "ETH/USD": {
+   "score": 0.3055555555555555,
+   "donchian": 0.3333333333333333,
+   "momentum": 0.3333333333333333,
+   "sma": 0.25,
+   "vol": 0.6995626518738769,
+   "close": 1573.05,
+   "exit_level": 1573.95,
+   "weight": 0.0
+  },
+  "SOL/USD": {
+   "score": 0.23148148148148148,
+   "donchian": 0.1111111111111111,
+   "momentum": 0.3333333333333333,
+   "sma": 0.25,
+   "vol": 0.7132230080037121,
+   "close": 60.05,
+   "exit_level": 59.629999999999995,
+   "weight": 0.0
+  },
+  "XRP/USD": {
+   "score": 0.1111111111111111,
+   "donchian": 0.0,
+   "momentum": 0.3333333333333333,
+   "sma": 0.0,
+   "vol": 0.6600284950198556,
+   "close": 0.77201,
+   "exit_level": null,
+   "weight": 0.0
+  },
+  "ADA/USD": {
+   "score": 0.1111111111111111,
+   "donchian": 0.0,
+   "momentum": 0.3333333333333333,
+   "sma": 0.0,
+   "vol": 0.6882479759789302,
+   "close": 0.123364,
+   "exit_level": null,
+   "weight": 0.0
+  },
+  "LINK/USD": {
+   "score": 0.23148148148148148,
+   "donchian": 0.1111111111111111,
+   "momentum": 0.3333333333333333,
+   "sma": 0.25,
+   "vol": 0.6698826762948962,
+   "close": 7.58072,
+   "exit_level": 7.419115,
+   "weight": 0.0
+  },
+  "AVAX/USD": {
+   "score": 0.1111111111111111,
+   "donchian": 0.0,
+   "momentum": 0.3333333333333333,
+   "sma": 0.0,
+   "vol": 0.7055393483649817,
+   "close": 5.633,
+   "exit_level": null,
+   "weight": 0.0
+  },
+  "LTC/USD": {
+   "score": 0.1111111111111111,
+   "donchian": 0.0,
+   "momentum": 0.3333333333333333,
+   "sma": 0.0,
+   "vol": 0.7256318655933514,
+   "close": 39.82,
+   "exit_level": null,
+   "weight": 0.0
+  },
+  "DOT/USD": {
+   "score": 0.0,
+   "donchian": 0.0,
+   "momentum": 0.0,
+   "sma": 0.0,
+   "vol": 0.7844543454792563,
+   "close": 0.5232,
+   "exit_level": null,
+   "weight": 0.0
+  },
+  "ATOM/USD": {
+   "score": 0.0,
+   "donchian": 0.0,
+   "momentum": 0.0,
+   "sma": 0.0,
+   "vol": 0.7527838076386348,
+   "close": 0.9044,
+   "exit_level": null,
+   "weight": 0.0
+  }
+ },
+ "btc": [
+  false,
+  48968.4,
+  68388.66
+ ],
+ "engine": "v5",
+ "health_key": "2026-12-b"
 }
