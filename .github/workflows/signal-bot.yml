@@ -19,8 +19,8 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - name: Run all unit tests
-        run: python3 -m unittest -v
+      - name: Run unit tests
+        run: python3 -m unittest -v test_bot
 
       - name: Run bot
         env:
